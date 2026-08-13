@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Projects | My Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+    <!-- Navigation -->
+
+    <header class="header">
+
+        <a href="index.html" class="logo">
+            MyPortfolio
+        </a>
+
+        <nav>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="about.html">
+                About
+            </a>
+
+            <a href="projects.html" class="active">
+                Projects
+            </a>
+
+            <a href="contact.html">
+                Contact
+            </a>
+
+        </nav>
+
+    </header>
+
+
+    <main class="section">
+
+
+        <!-- Portfolio Projects -->
+
+        <h1>My Projects</h1>
+
+        <div class="project-grid">
+
+
+            <div class="project card">
+
+                <h2>MedVault</h2>
+
+                <p>
+
+                    A medical appointment and health record
+                    management system designed to simplify
+                    healthcare management.
+
+                </p>
+
+                <p class="tech">
+
+                    Java • Spring Boot • React • MySQL
+
+                </p>
+
+            </div>
+
+
+            <div class="project card">
+
+                <h2>Online Book Store</h2>
+
+                <p>
+
+                    An e-commerce style bookstore interface
+                    for browsing and purchasing books.
+
+                </p>
+
+                <p class="tech">
+
+                    HTML • CSS • JavaScript
+
+                </p>
+
+            </div>
+
+
+            <div class="project card">
+
+                <h2>Smart Weather Dashboard</h2>
+
+                <p>
+
+                    A responsive weather application that
+                    retrieves real-time information through
+                    a public API.
+
+                </p>
+
+                <p class="tech">
+
+                    HTML • CSS • JavaScript • API
+
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- ========================= -->
+        <!-- TO-DO LIST -->
+        <!-- ========================= -->
+
+        <section class="todo card">
+
+            <h2>My To-Do List</h2>
+
+            <p>
+                Tasks are automatically saved using
+                browser localStorage.
+            </p>
+
+
+            <div class="todo-input">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter a task"
+                >
+
+                <button
+                    class="btn"
+                    id="addTask"
+                >
+                    Add Task
+                </button>
+
+            </div>
+
+
+            <ul id="taskList"></ul>
+
+        </section>
+
+
+        <!-- ========================= -->
+        <!-- PRODUCT LISTING -->
+        <!-- ========================= -->
+
+        <section class="product-section">
+
+            <h2>Product Listing</h2>
+
+            <p>
+                Filter products by category or price
+                and sort them based on price or rating.
+            </p>
+
+
+            <!-- Filters -->
+
+            <div class="controls">
+
+
+                <!-- Category -->
+
+                <select id="categoryFilter">
+
+                    <option value="all">
+                        All Categories
+                    </option>
+
+                    <option value="electronics">
+                        Electronics
+                    </option>
+
+                    <option value="fashion">
+                        Fashion
+                    </option>
+
+                    <option value="accessories">
+                        Accessories
+                    </option>
+
+                </select>
+
+
+                <!-- Price -->
+
+                <select id="priceFilter">
+
+                    <option value="all">
+                        All Prices
+                    </option>
+
+                    <option value="low">
+                        Under ₹5,000
+                    </option>
+
+                    <option value="medium">
+                        ₹5,000 - ₹30,000
+                    </option>
+
+                    <option value="high">
+                        Above ₹30,000
+                    </option>
+
+                </select>
+
+
+                <!-- Sorting -->
+
+                <select id="sortOption">
+
+                    <option value="default">
+                        Sort By
+                    </option>
+
+                    <option value="priceLow">
+                        Price: Low to High
+                    </option>
+
+                    <option value="priceHigh">
+                        Price: High to Low
+                    </option>
+
+                    <option value="rating">
+                        Rating: High to Low
+                    </option>
+
+                </select>
+
+
+            </div>
+
+
+            <!-- Products -->
+
+            <div
+                id="productList"
+                class="product-grid"
+            >
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            © 2026 My Portfolio. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
